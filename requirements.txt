@@ -1,0 +1,8 @@
+ollama
+langchain
+streamlit
+openai
+pandas
+numpy
+langchain-community
+langchain-core
